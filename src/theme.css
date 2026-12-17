@@ -1,0 +1,24 @@
+/* Farben, Schriften und Maße an einer Stelle. Überall sonst nur var(--…) verwenden. */
+:root {
+  color-scheme: dark;
+
+  --bg: #14110d;
+  --card: #231d16;
+  --text: #f1e6c8;
+  --muted: #b8aa8a;
+  --accent: #e3a33a;
+  --on-accent: #14110d;
+  --warning: #e2725b;
+  --ready: #8fb573;
+  --line: rgb(241 230 200 / 0.16);
+
+  /* Schreibmaschine nur für Biernamen, Sudnummern und Seitentitel */
+  --font-label: 'Special Elite', 'Courier New', monospace;
+  --font-text: 'IBM Plex Sans', system-ui, sans-serif;
+
+  --gap: 16px;
+  --radius: 6px;
+  /* Mindestgröße für alles, was man antippt (nasse Hände) */
+  --touch: 48px;
+  --bottom-bar: 80px;
+}
